@@ -4,7 +4,7 @@ The tutorial (and the instructions below) assume that you have access to Lonesta
 
 Before accessing Lonestar, read the [Lonestar 6 User Guide](https://portal.tacc.utexas.edu/user-guides/lonestar6) to learn about how to properly use TACC resources.
 
-You will also need to add two factor authentication to your TACC account by installing the **TACC Token** app either for (iOS)[https://itunes.apple.com/us/app/tacc-token/id1081516137?mt=8] or (Android)[https://itunes.apple.com/us/app/tacc-token/id1081516137?mt=8] or by using a different MFA application. See more information about this process (here)[https://portal.tacc.utexas.edu/tutorials/multifactor-authentication]. 
+You will also need to add two factor authentication to your TACC account by installing the **TACC Token** app either for (iOS)[https://itunes.apple.com/us/app/tacc-token/id1081516137?mt=8] or [Android](https://itunes.apple.com/us/app/tacc-token/id1081516137?mt=8) or by using a different MFA application. See more information about this process [here](https://portal.tacc.utexas.edu/tutorials/multifactor-authentication). 
 
 # Editing files on Lonestar
 

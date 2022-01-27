@@ -17,7 +17,7 @@ The tutorial currently does not cover the following, but could be expanded in th
 
 # Installation
 
-First, follow the [installation instructions](TACC-Instructions.md) to:
+First, follow the [installation instructions](https://github.com/prestonlab/fprep/wiki/TACC-Instructions) to:
 * set up a TACC account
 * get access to Lonestar 6
 * get access to the Lonestar 6 virtual login node
@@ -30,9 +30,9 @@ The tutorial is divided into six parts. There is a copy of the files taken at th
 
 You can access the steps you need quickly here: 
 
-[Part 1: Getting Data](Part-1:-Getting-Data.md)
-[Part 2: Converting to NIfTI](Part-2:-Converting-to-NIfTI.md)
-[Part 3: Organizing Data](Part-3:-Organizing-Data.md)
-[Part 4: Basinc BOLD Preprocessing](Part-4:-Basic-BOLD-Preprocessing.md)
-[Part 5: Anatomical Preprocessing](Part-5:-Anatomical-Preprocessing.md)
-[Part 6: BOLD Unwarping and Registration](Part-6:-BOLD-Unwarping-and-Registration.md)
+[Part 1: Getting Data](https://github.com/prestonlab/fprep/wiki/Part-1:-Getting-Data)
+[Part 2: Converting to NIfTI](https://github.com/prestonlab/fprep/wiki/Part-2:-Converting-to-NIfTI)
+[Part 3: Organizing Data](https://github.com/prestonlab/fprep/wiki/Part-3:-Organizing-Data)
+[Part 4: Basinc BOLD Preprocessing](https://github.com/prestonlab/fprep/wiki/Part-4:-Basic-BOLD-Preprocessing)
+[Part 5: Anatomical Preprocessing](https://github.com/prestonlab/fprep/wiki/Part-5:-Anatomical-Preprocessing)
+[Part 6: BOLD Unwarping and Registration](https://github.com/prestonlab/fprep/wiki/Part-6:-BOLD-Unwarping-and-Registration)
