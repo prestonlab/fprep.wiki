@@ -1,5 +1,3 @@
-# Part 1: Getting Data
-
 If you haven't already, follow the [Installation Instructions](https://github.com/prestonlab/fat/wiki/Installation) to set up your account on Lonestar and install necessary software. **Remember, there are things that you will have needed to add to your .bash directory that are FAT specific before continuing onward to this tutorial; so check the Installation page again, especially the 'Editing the PATH' section!  **
 
 ssh into the virtual login node on Lonestar (replace $username with your TACC username):
