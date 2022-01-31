@@ -62,7 +62,6 @@ To make use of fprep commands, you need to set up a Python virtual environment. 
 Begin by heading over to your `$WORK` directory on ls6 and execute the following commands.
 
 ```bash
-cd $WORK
 python3 -m venv $WORK/fprep  # create environment directory
 . $WORK/fprep/bin/activate  # activate the environment
 pip install git+https://github.com/prestonlab/fprep.git
