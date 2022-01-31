@@ -74,14 +74,16 @@ You may also want to use the -m flag (put at the end, with the other launch opti
 
 ### Viewing FreeSurfer Images
 
-FreeSurfer comes with a very good image and surface viewer, FreeView. To open it, on the virtual login node or in an idev session:
+FreeSurfer comes with a very good image and surface viewer, FreeView. To open it, in an idev session:
 
 ```bash
 module load swr
 freeview &
 ```
 
-This will launch the application. Note that, in addition to the modules we loaded earlier, you also need to have the swr module loaded to use FreeView. Try File>Load Volume and selecting `$STUDYDIR/bender_03/anatomy/bender_03/mri/brain.finalsurfs.mgz` and then File>Load Surface and selecting `lh.pial`, to see both the T1 scan and the estimated cortical surface for the left hemisphere.
+This will launch the application. Note that, in addition to the modules we loaded earlier, you also need to have the swr module loaded to use FreeView. Currently, swr is not installed on Lonestar 6. However, you can run FreeView using a [remote desktop](https://portal.tacc.utexas.edu/user-guides/lonestar6#remote-desktop-access).
+
+Try File>Load Volume and selecting `$STUDYDIR/bender_03/anatomy/bender_03/mri/brain.finalsurfs.mgz` and then File>Load Surface and selecting `lh.pial`, to see both the T1 scan and the estimated cortical surface for the left hemisphere.
 
 Some of the FreeSurfer-related modules (mainly matlab, I think) can interfere with the operation of other modules, so I tend to not have them loaded by default. You can use `module unload` to unload the modules after you are finished using FreeSurfer and FreeView.
 
