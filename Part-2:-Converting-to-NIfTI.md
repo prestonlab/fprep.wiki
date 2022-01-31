@@ -58,7 +58,7 @@ Each rows displays information about one image, with the dimensions, resolution,
 
 ## Viewing Images
 
-Take a look at the files using fslview. On the virtual login, type: `fslview &` to run fslview in the background (i.e. without tying up your terminal). Choose File>Open, then navigate to `bender_03/anatomy/comprages002a1001.nii.gz`. This high-resolution MPRAGE scan is used for registering functional scans to anatomy. Note there are three versions of the MPRAGE; the first is the raw image, the one with an "o" prefix has been changed to standard orientation, and the one with a "co" prefix has also been cropped.
+Take a look at the files using fslview. In an idev session, type: `fslview &` to run fslview in the background (i.e. without tying up your terminal). Choose File>Open, then navigate to `bender_03/anatomy/comprages002a1001.nii.gz`. This high-resolution MPRAGE scan is used for registering functional scans to anatomy. Note there are three versions of the MPRAGE; the first is the raw image, the one with an "o" prefix has been changed to standard orientation, and the one with a "co" prefix has also been cropped.
 
 Close the MPRAGE scan, and open the functional scan under `bender_03/BOLD/functionalprexs009a001.nii.gz`. Note how the prefrontal cortex is distorted due to proximity to the sinuses. Press the filmstrip button on the toolbar to play through the scan like a movie.
 
