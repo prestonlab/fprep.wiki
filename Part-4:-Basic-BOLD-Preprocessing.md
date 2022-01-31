@@ -106,4 +106,4 @@ That looks right, so now we can define and submit a job in one line at the termi
 rlaunch "prep_bold_run.sh $STUDYDIR/{s}/BOLD/{r}" $SUBJIDS $RUNIDS -N 1 -n 4 -a 6 -r 02:00:00 -p development
 ```
 
-This might seem like overkill for 2 subjects with 2 runs each, but being able to construct commands automatically like this is useful when you have, say, 30 subjects with 6 runs each, where typing out the commands by hand is not practical.
+This might seem like overkill for 2 subjects with 2 runs each, but being able to construct commands automatically like this is useful for quickly submitting jobs to process many subjects and runs.
