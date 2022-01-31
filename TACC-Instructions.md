@@ -48,7 +48,6 @@ Close the `ssh` connection by typing `exit` or pressing `control-D`, and `ssh` i
 
 ```bash
 which fsl
-which fslview
 which antsRegistration
 ```
 
