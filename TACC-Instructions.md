@@ -151,27 +151,3 @@ export RUNIDS=prex_1:study_1 # list of runs to process in current study
 When you log in, the code in the `.bashrc` file is sourced; this does the same thing as if you directly entered the lines yourself. Note, however, that the `.bashrc` template on Lonestar 6 is designed to only run most code once per `ssh` session (this is done to avoid code re-running when you submit a job to run on the cluster).
 
 In order for changes to the `.bashrc` to take effect, you can either log out any existing `ssh` sessions on Lonestar and `ssh` back in, or just copy and paste the lines you want to run directly into the terminal on an existing `ssh` session.
-
-# Running a test script
-
-If you have having problems running one of the scripts in the pipeline, and it seems like there might be a problem with one of the installed python packages or some other software used by the pipeline, try running the test script [test_prep_bold.sh](https://github.com/prestonlab/fat/blob/master/preproc/test_prep_bold.sh). It runs prep_bold_run.sh on a sample functional run from the tutorial dataset; this script involves a number of different software packages, including ANTs, FSL, and an number of python packages, so this script seems to fail most often when some software dependency changes.
-
-First, set up a clean environment by temporarily renaming your .bashrc file:
-
-```bash
-mv ~/.bashrc ~/dot_bashrc_backup
-```
-
-Then log out and log back in. You'll then have just the basic default TACC environment. To run the test script, if your copy of FAT is in `$HOME/analysis/fat`:
-
-```bash
-. ~/analysis/fat/preproc/test_prep_bold.sh
-```
-
-That will set up a minimal environment for running FAT, and submit a job to run prep_bold_run.sh. Output will be saved in your current directory in a file called `prep_bold.o[job id]`, where job id is the identifier assigned by the cluster scheduler. Wait for the job to finish; it may take almost an hour. If you see any errors, this means that the script is failing with the standard environment, so there is probably something wrong with one of the software dependencies. The specific error message can help diagnose the problem.
-
-When you're done diagnosing, rename your .bashrc file to the correct filename so it will run next time you log into Lonestar:
-
-```bash
-mv ~/dot_bashrc_backup ~/.bashrc
-```
