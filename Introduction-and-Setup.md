@@ -20,9 +20,8 @@ The tutorial currently does not cover the following, but could be expanded in th
 First, follow the [installation instructions](https://github.com/prestonlab/fprep/wiki/TACC-Instructions) to:
 * set up a TACC account
 * get access to Lonestar 6
-* get access to the Lonestar 6 virtual login node
-* set up a GitHub account
-* set up lab software in your Lonestar 6 HOME directory
+* use TACC's module system to load dependencies
+* set up a Python 3 virtual environment with fPrep
 
 # Tutorial
 
