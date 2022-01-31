@@ -1,4 +1,4 @@
-So far, we have run one thing at a time in the virtual login node. For most processing, however, we can run much more efficiently using the compute nodes on Lonestar. Make sure to read the [Lonestar User Guide](https://portal.tacc.utexas.edu/user-guides/lonestar5) to learn about the cluster and how to use it properly.
+So far, we have run one thing at a time using an idev session. For most processing, however, we can run much more efficiently using the compute nodes on Lonestar. Make sure to read the [Lonestar User Guide](https://portal.tacc.utexas.edu/user-guides/lonestar5) to learn about the cluster and how to use it properly.
 
 We'll first run prep_bold_run.sh on each functional run to do basic preprocessing of the BOLD data, including motion correction, brain extraction, and quality assurance. For (almost) every script in FAT, you can get basic information about how to run it by just entering the name of the script:
 
