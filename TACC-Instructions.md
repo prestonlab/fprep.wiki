@@ -69,6 +69,8 @@ pip install ezlaunch  # utilities for submitting jobs
 ```
 This will both create the python virtual environment (called fprep) and activate it for your current session. You will notice that a `(fprep)` will appear at the beginning of your command prompt. 
 
+In later sessions (e.g., if you log out and log back in), you just need to run `. $WORK/fprep/bin/activate` to activate the environment. If you want, you can add that command to your `$HOME/.bashrc` file to execute automatically on login.
+
 From here, you can test that eveything is working as intended. 
 
 ```bash
