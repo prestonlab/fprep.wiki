@@ -36,12 +36,13 @@ For fprep to function properly, there are some modules that must be loaded on lo
 
 ```bash
 module use /work/03206/mortonne/software/modules # makes lab-wide software available
-module load fsl/5.0.11 # main fMRI analysis package
-module load ants/2.1.0 # used for registration and template generation
+module load fsl/5.0.11  # main fMRI analysis package
+module load fslview/5.0.9  # MR image viewer
+module load ants/2.1.0  # used for registration and template generation
 module load matlab
 module load freesurfer/6.0.0 
-module load fprepcore # core modules and scripts maintained in fprep
-module load python/3.9.7 # language used by many scripts
+module load fprepcore  # core modules and scripts maintained in fprep
+module load python/3.9.7  # language used by many scripts
 ```
 
 Close the `ssh` connection by typing `exit` or pressing `control-D`, and `ssh` into Lonestar again. As part of signing in, the commands in the `.bashrc` file will be loaded. Check the installation of some of the packages:
